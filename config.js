@@ -63,7 +63,7 @@ const CONFIG = {
   bookings: [
     { date:'2026-12-20', slot:'13:55', who:'LSS' },
     { date:'2026-12-20', slot:'09:15', who:'LXL4hff' },
-    { date:'2026-12-06', slot:'11:00', who:'LYH' },
+    { date:'2026-12-10', slot:'17:15', who:'LYH' },
     { date:'2026-12-05', slot:'09:00', who:'DFRs8m8' },
     { date:'2026-12-11', slot:'13:55', who:'ZJFPs4g', rejuran:true },
     { date:'2026-12-18', slot:'09:00', who:'LXYx3tW' },
