@@ -215,7 +215,7 @@
     <div class="seg-foot">
       <span><b>12 月週六開診日</b>：12/5、12/12 (林口)、12/19</span>
       <span><b>休診</b>：12/13 (日)</span>
-      <span><b>2027 年 1 月週六開診日</b>：依公告</span>
+      <span><b>2027 年 1 月週六開診日</b>：1/2，其餘依公告</span>
       <span><b>2027 年 2 月週六開診日</b>：依公告</span>
       <span><b>休診</b>：2/5 (五) – 2/10 (三)</span>
       <span id="sessOffNote"></span>
@@ -253,7 +253,7 @@
 </div>
 
 <!-- 讀美顏針預約共用設定（同一份 config.js → 報到時間自動同步） -->
-<script src="config.js?v=122"></script>
+<script src="config.js?v=123"></script>
 <script>
   // 代診（不提供美顏針）。診別：早/午/晚；院區預設龜山，其他院區寫成 '晚:林口'
   const LOCUM = {
@@ -407,7 +407,7 @@
     g+='</div>';
     const mm=String(m+1).padStart(2,'0');
     const satDates=(CFG.saturdayMorningDates||[]).filter(x=>x.startsWith(y+'-'+mm)).map(x=>(m+1)+'/'+Number(x.slice(8))+((CFG.saturdayMorningLoc||{})[x]?' ('+CFG.saturdayMorningLoc[x]+')':''));
-    const satFoot='<div class="seg-foot"><span><b>本月週六開診日</b>：'+(satDates.length?satDates.join('、'):'依公告')+'</span></div>';
+    const satFoot='<div class="seg-foot"><span><b>本月週六開診日</b>：'+(satDates.length?satDates.join('、')+((CFG.saturdayMorningPendingMonths||[]).includes(y+'-'+mm)?'，其餘依公告':''):'依公告')+'</span></div>';
     return '<div class="cal-month" id="p2m'+(m+1)+'"><div class="cal-mhead">'+y+' 年 '+(m+1)+' 月'
          + (tags[m]?'<span class="tag">'+tags[m]+'</span>':'') + '</div><div class="scroll">'+g+'</div>'+satFoot+'</div>';
   }
