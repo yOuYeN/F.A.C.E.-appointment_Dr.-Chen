@@ -62,6 +62,7 @@ const CONFIG = {
   //   時段代碼：'09:00'(週五早上/週六早上) '13:55'(下午) '17:15'(晚上)
   //            '11:00'(週日早上) '13:55'(週日下午)
   bookings: [
+    { date:'2026-12-12', slot:'11:00', who:'CFRG6av', rejuran:true },
     { date:'2026-12-06', slot:'09:15', who:'CRL9j4e' },
     { date:'2026-12-06', slot:'13:45', who:'XMR' },
     { date:'2026-12-27', slot:'09:00', who:'CRL9j4e' },
@@ -75,6 +76,7 @@ const CONFIG = {
 
   // ★ 特例加開時段（排班表沒有、單獨某日加開一格）：date, slot(時段代碼), label(格內顯示), copy(LINE 訊息用)
   extraSlots: [
+    { date:'2026-12-12', slot:'11:00', label:'11:00', copy:'早上 11:00 (林口)', loc:'林口' },
     { date:'2026-12-06', slot:'09:15', label:'09:15', copy:'早上 09:15' },
     { date:'2026-12-06', slot:'13:45', label:'13:45', copy:'下午 13:45' },
     { date:'2026-12-27', slot:'09:00', label:'09:00', copy:'早上 09:00' },
