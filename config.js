@@ -68,8 +68,8 @@ const CONFIG = {
     { date:'2026-12-27', slot:'09:00', who:'CRL9j4e' },
     { date:'2026-12-20', slot:'13:55', who:'LSS' },
     { date:'2026-12-20', slot:'09:15', who:'LXL4hff' },
-    { date:'2026-12-10', slot:'17:15', who:'LYH' },
     { date:'2026-12-05', slot:'09:00', who:'DFRs8m8' },
+    { date:'2026-12-11', slot:'11:00', who:'XHQpQ5d' },
     { date:'2026-12-11', slot:'13:55', who:'ZJFPs4g', rejuran:true },
     { date:'2026-12-18', slot:'09:00', who:'LXYx3tW' },
   ],
@@ -81,6 +81,7 @@ const CONFIG = {
     { date:'2026-12-06', slot:'13:45', label:'13:45', copy:'下午 13:45' },
     { date:'2026-12-27', slot:'09:00', label:'09:00', copy:'早上 09:00' },
     { date:'2026-12-20', slot:'09:15', label:'09:15', copy:'早上 09:15' },
+    { date:'2026-12-11', slot:'11:00', label:'11:00', copy:'早上 11:00' },
   ],
 
   // ★ 個別患者「提早報到」特例（僅該患者「專屬連結 ?who=」與本機後台顯示調整後時間；公用頁與其他人完全不變）
