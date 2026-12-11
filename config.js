@@ -72,6 +72,7 @@ const CONFIG = {
     { date:'2026-12-11', slot:'11:00', who:'XHQpQ5d' },
     { date:'2026-12-11', slot:'13:55', who:'ZJFPs4g', rejuran:true },
     { date:'2026-12-18', slot:'09:00', who:'LXYx3tW' },
+    { date:'2026-12-26', slot:'17:15', who:'ZJFPs4g' },
   ],
 
   // ★ 特例加開時段（排班表沒有、單獨某日加開一格）：date, slot(時段代碼), label(格內顯示), copy(LINE 訊息用)
