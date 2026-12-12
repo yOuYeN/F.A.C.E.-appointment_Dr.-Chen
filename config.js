@@ -66,6 +66,7 @@ const CONFIG = {
     { date:'2026-12-06', slot:'09:15', who:'CRL9j4e' },
     { date:'2026-12-06', slot:'13:45', who:'XMR' },
     { date:'2026-12-27', slot:'09:00', who:'CRL9j4e' },
+    { date:'2026-12-27', slot:'13:55', who:'CFRG6av' },
     { date:'2026-12-20', slot:'13:55', who:'LSS' },
     { date:'2026-12-20', slot:'09:15', who:'LXL4hff' },
     { date:'2026-12-05', slot:'09:00', who:'DFRs8m8' },
