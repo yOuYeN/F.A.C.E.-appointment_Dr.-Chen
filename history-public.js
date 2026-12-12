@@ -5,6 +5,7 @@
    ★ 前台 index.html「我的歷程」Tab 依網址 ?who=pid 過濾顯示。
    ========================================================= */
 const HISTORY_PUBLIC = [
+  {"pid":"CFRG6av","date":"2026-12-12","loc":"林口","slot":"11:00","note":"第1次","rejuran":1,"rejuranType":"白瓷水光"},
   {"pid":"ZJFPs4g","date":"2026-12-11","loc":"林口","slot":"13:55","note":"第4次","rejuran":1,"rejuranType":"修復水光"},
   {"pid":"XHQpQ5d","date":"2026-12-11","loc":"龜山","slot":"11:00","note":"第1次"},
   {"pid":"XMR","date":"2026-12-06","loc":"林口","slot":"13:45","note":"第21次"},
