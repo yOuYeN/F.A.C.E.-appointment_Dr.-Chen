@@ -72,6 +72,7 @@ const CONFIG = {
     { date:'2026-12-11', slot:'11:00', who:'XHQpQ5d' },
     { date:'2026-12-11', slot:'13:55', who:'ZJFPs4g', rejuran:true },
     { date:'2026-12-18', slot:'09:00', who:'LXYx3tW' },
+    { date:'2026-12-18', slot:'13:55', who:'XHQpQ5d' },
     { date:'2026-12-26', slot:'17:15', who:'ZJFPs4g' },
   ],
 
