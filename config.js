@@ -77,6 +77,7 @@ const CONFIG = {
     { date:'2026-12-18', slot:'09:00', who:'LXYx3tW' },
     { date:'2026-12-19', slot:'09:00', who:'LMY' },
     { date:'2026-12-21', slot:'13:55', who:'XHQpQ5d' },
+    { date:'2026-12-17', slot:'17:15', who:'LYH' },
     { date:'2026-12-26', slot:'17:15', who:'ZJFPs4g' },
   ],
 
