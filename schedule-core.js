@@ -29,12 +29,13 @@ function clinicForDate(d){
   const iso = ymd(d);
   const friPm = iso >= CONFIG.fridayLinkouPmDate;      // 週五是否已增開林口午診
   const satAfter = iso >= CONFIG.saturdayExtraDate;     // 週六是否已加下午+晚上
+  const am = iso >= (CONFIG.morning0910Date || '9999-12-31') ? '09:10' : '09:00';   // 週五／週六早上制式格時間（2027-01 起 09:10）
   let loc=null, slots=[];
 
   if(wd===1){ loc='龜山'; slots=[{key:'13:55',label:'13:55',copy:'13:55'}]; }            // 一
   else if(wd===4){ loc='龜山'; slots=[{key:'17:15',label:'17:15',copy:'17:15'}]; }       // 四
   else if(wd===5){                                                                       // 五：早診龜山；九月起加午診林口（slot.loc 覆寫當日院區）
-    loc='龜山'; slots=[{key:'09:00',label:'早上',copy:'早上 (09:00 - 12:00)'}];
+    loc='龜山'; slots=[{key:am,label:'早上',copy:'早上 ('+am+' - 12:00)'}];
     if(friPm) slots.push({key:'13:55',label:'13:55',copy:'下午 13:55 (林口)',loc:'林口'});
   }
   else if(wd===0){ loc='林口'; slots=[{key:'11:00',label:'11:00',copy:'11:00'},{key:'13:55',label:'13:55',copy:'13:55'}]; } // 日
@@ -43,9 +44,9 @@ function clinicForDate(d){
     const monthStr = iso.substring(0,7);
     if(CONFIG.saturdayMorningDates.includes(iso)){
       const satLoc = (CONFIG.saturdayMorningLoc||{})[iso];   // 週六早診院區覆寫（如 12/12 林口）；slot.loc 覆寫當日院區
-      slots.push(satLoc ? {key:'09:00',label:'09:00',copy:'09:00 ('+satLoc+')',loc:satLoc} : {key:'09:00',label:'09:00',copy:'09:00'});
+      slots.push(satLoc ? {key:am,label:am,copy:am+' ('+satLoc+')',loc:satLoc} : {key:am,label:am,copy:am});
     } else if((CONFIG.saturdayMorningPendingMonths||[]).includes(monthStr)){
-      slots.push({key:'09:00',label:'待定',copy:'',pending:true});
+      slots.push({key:am,label:'待定',copy:'',pending:true});
     }
     if(satAfter){ slots.push({key:'13:55',label:'13:55',copy:'13:55'}); slots.push({key:'17:15',label:'17:15',copy:'17:15'}); }
     if(slots.length===0) return null;
