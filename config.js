@@ -86,6 +86,7 @@ const CONFIG = {
     { date:'2026-12-21', slot:'13:55', who:'XHQpQ5d' },
     { date:'2026-12-17', slot:'17:15', who:'LYH' },
     { date:'2026-12-26', slot:'17:15', who:'ZJFPs4g' },
+    { date:'2027-01-08', slot:'13:55', who:'ZJFPs4g', rejuran:true },
     { date:'2027-01-15', slot:'09:10', who:'LXYx3tW' },
     { date:'2027-01-23', slot:'13:50', note:'母女綁定 2 位', who:['LBZ','WJY'] },
     { date:'2027-01-10', slot:'09:15', who:'LXL4hff' },
