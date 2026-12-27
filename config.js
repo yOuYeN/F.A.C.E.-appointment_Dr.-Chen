@@ -96,6 +96,7 @@ const CONFIG = {
     { date:'2027-01-03', slot:'11:00', who:'QMY' },
     { date:'2027-01-24', slot:'11:00', who:'QMY' },
     { date:'2027-02-21', slot:'11:00', who:'QMY' },
+    { date:'2027-02-14', slot:'13:55', who:'LSS' },
   ],
 
   // ★ 特例加開時段（排班表沒有、單獨某日加開一格）：date, slot(時段代碼), label(格內顯示), copy(LINE 訊息用)
