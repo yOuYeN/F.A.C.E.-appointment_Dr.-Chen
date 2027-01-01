@@ -5,7 +5,7 @@
    ★ 前台 index.html「我的歷程」Tab 依網址 ?who=pid 過濾顯示。
    ========================================================= */
 const HISTORY_PUBLIC = [
-  {"pid":"XMR","date":"2026-12-27","loc":"林口","slot":"11:30","note":"第22次"},
+  {"pid":"XMR","date":"2026-12-27","loc":"林口","slot":"11:30","note":"第23次"},
   {"pid":"CRL9j4e","date":"2026-12-27","loc":"林口","slot":"09:00","note":"第2次"},
   {"pid":"ZJFPs4g","date":"2026-12-26","loc":"龜山","slot":"17:15","note":"第5次"},
   {"pid":"XHQpQ5d","date":"2026-12-21","loc":"龜山","slot":"13:55","note":"第2次"},
@@ -16,15 +16,16 @@ const HISTORY_PUBLIC = [
   {"pid":"CFRG6av","date":"2026-12-12","loc":"林口","slot":"11:00","note":"第1次","rejuran":1,"rejuranType":"白瓷水光"},
   {"pid":"ZJFPs4g","date":"2026-12-11","loc":"林口","slot":"13:55","note":"第4次","rejuran":1,"rejuranType":"修復水光"},
   {"pid":"XHQpQ5d","date":"2026-12-11","loc":"龜山","slot":"11:00","note":"第1次"},
-  {"pid":"XMR","date":"2026-12-06","loc":"林口","slot":"13:45","note":"第21次"},
+  {"pid":"XMR","date":"2026-12-06","loc":"林口","slot":"13:45","note":"第22次"},
   {"pid":"CRL9j4e","date":"2026-12-06","loc":"林口","slot":"09:15","note":"第1次"},
   {"pid":"DFRs8m8","date":"2026-12-05","loc":"龜山","slot":"09:00","note":"第6次"},
   {"pid":"ZJFPs4g","date":"2026-11-28","loc":"龜山","slot":"17:15","note":"第3次"},
   {"pid":"LXYx3tW","date":"2026-11-27","loc":"龜山","slot":"09:00","note":"第7次"},
   {"pid":"LXL4hff","date":"2026-11-22","loc":"林口","slot":"09:10","note":"第1次"},
-  {"pid":"XMR","date":"2026-11-20","loc":"林口","slot":"16:00","note":"第20次"},
+  {"pid":"XMR","date":"2026-11-20","loc":"林口","slot":"16:00","note":"第21次"},
   {"pid":"LSS","date":"2026-11-15","loc":"林口","slot":"13:55","note":"第9次"},
   {"pid":"ZJFPs4g","date":"2026-11-13","loc":"林口","slot":"13:55","note":"第2次"},
+  {"pid":"XMR","date":"2026-11-08","loc":"林口","note":"第20次"},
   {"pid":"LBZ","date":"2026-11-07","loc":"龜山","slot":"09:00","note":"第7次"},
   {"pid":"WJY","date":"2026-11-07","loc":"龜山","slot":"09:00","note":"第7次"},
   {"pid":"QMY","date":"2026-11-01","loc":"林口","slot":"10:30","note":"第5次"},
