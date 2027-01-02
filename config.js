@@ -47,7 +47,7 @@ const CONFIG = {
 
   // ★ 麗珠蘭建議日的「習慣星期」覆寫（0=日 1=一 … 5=五 6=六；未列者自動用全歷程星期眾數）
   //   患者之後固定回診日改了、但歷程眾數還停在舊星期時用（代碼非姓名）
-  rejuranHabitWeekday: { XMR: 5 },
+  rejuranHabitWeekday: { XMR: 5, CFRG6av: 0 },
 
   // ★ 麗珠蘭建議日「只顯示指定單一日期」覆寫（演算法給多個候選日、想只留一個時用；日期過了自動失效回演算法）
   rejuranSuggestPin: {},
