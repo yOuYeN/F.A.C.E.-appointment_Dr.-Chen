@@ -55,7 +55,6 @@ const CONFIG = {
   // ★ 下次美顏針建議日（歷程頁顯示「建議施作時間」，與麗珠蘭那三條同一遣詞；過期日期自動消失、該患者約好下次後自動收起）
   //   值兩種寫法：日期陣列 ['YYYY-MM-DD',…] →「A or B」；區間 { from:'YYYY-MM-DD', to:'YYYY-MM-DD' } →「A ～ B」（to 過了才消失）
   nextSuggest: {
-    XHQpQ5d: { from:'2026-12-28', to:'2027-01-09' },
   },
 
   // ★ 週六早上「待定」月份（顯示灰底不開放，等月初公告後再補入 saturdayMorningDates）
@@ -83,6 +82,7 @@ const CONFIG = {
     { date:'2027-02-21', slot:'11:00', who:'QMY' },
     { date:'2027-02-14', slot:'13:55', who:'LSS' },
     { date:'2027-01-01', slot:'13:55', who:'XMR' },
+    { date:'2027-01-04', slot:'13:55', who:'XHQpQ5d' },
   ],
 
   // ★ 特例加開時段（排班表沒有、單獨某日加開一格）：date, slot(時段代碼), label(格內顯示), copy(LINE 訊息用)
